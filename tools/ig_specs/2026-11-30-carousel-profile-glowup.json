@@ -1,0 +1,59 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Monday profile glow-up",
+   "title": "Seniors can't refer a profile they can't see",
+   "theme": "teal",
+   "emoji": "✨"
+  },
+  {
+   "kind": "tip",
+   "num": 1,
+   "title": "Resume first. Everything else later.",
+   "body": "Alumni only see students with an active resume. Upload one PDF tonight, polish it next week."
+  },
+  {
+   "kind": "shot",
+   "title": "Your profile coach keeps score",
+   "shot": "screenshots/profile-coach.png",
+   "crop": [
+    40,
+    270,
+    1400,
+    990
+   ],
+   "caption": "A 0 to 100 score, plus the quickest next steps."
+  },
+  {
+   "kind": "tip",
+   "num": 2,
+   "title": "One real project beats ten skill tags",
+   "body": "What you built, a link to it, and the stack. That's the part a senior actually opens."
+  },
+  {
+   "kind": "shot",
+   "title": "Projects, right on your profile",
+   "shot": "screenshots/student-projects.png",
+   "crop": [
+    135,
+    170,
+    866,
+    575
+   ],
+   "caption": "Description, link and skills for each project."
+  },
+  {
+   "kind": "tip",
+   "num": 3,
+   "title": "Watch for 'Not visible yet' to disappear",
+   "body": "Hit the target and alumni at matching companies can see you for referrals. LinkedIn, GPA and a portfolio link add points too."
+  },
+  {
+   "kind": "cta",
+   "title": "Save this before placement season",
+   "body": "Tag your college. 30-day free trial for colleges, no card needed.",
+   "button": "mycampusforum.com"
+  }
+ ]
+}
