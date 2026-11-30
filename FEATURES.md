@@ -31,7 +31,7 @@ All daily posting tasks (LinkedIn, Instagram, X/Twitter) pick features from this
 | F18 | Bulk invitations (CSV import) | Institutions | Invite thousands of students/alumni from a CSV with templates, de-duplication and history | live | admin-csv-bulk-invite.png | | | 2026-11-14 |
 | F19 | Announcements (email + in-app) | Institutions | Broadcast to students, alumni or specific channels with sent/read tracking | live | admin-announcements-read-tracking.png | | | 2026-11-15 |
 | F20 | Admin dashboard & placement funnel | Institutions | One view of students, alumni, connections, sessions, flags and the match → interview → offer funnel | live | admin-dashboard.png | | | |
-| F21 | Student facilitation status | Institutions | See who never logged in, who's missing a resume, who's active — and nudge them | live | admin-student-facilitation.png / admin-student-reminder.png | | | |
+| F21 | Student facilitation status | Institutions | See who never logged in, who's missing a resume, who's active — and nudge them | live | admin-student-facilitation.png / admin-student-reminder.png | | | 2026-12-01 |
 | F22 | Content moderation (flags) | Institutions | Flagged content goes to admins before it affects users; escalation workflow | live | admin-moderation-flags.png | | | |
 | F23 | Support inbox / Contact Admin | Everyone | Students and alumni message the admin team directly; admins work a shared inbox | live | admin-support-inbox.png | | | |
 | F24 | Real-time notifications | Everyone | Approvals, announcements, registrations and cancellations update live in ~1 second, no refresh | live (NEW) | student-notifications-bell.png | | 2026-10-28 | 2026-10-16 |
