@@ -1,0 +1,55 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Swipe: welcome tours",
+   "title": "New app, no senior to show you around? It shows itself",
+   "theme": "purple",
+   "emoji": "🧭"
+  },
+  {
+   "kind": "shot",
+   "title": "1. First login? A one-minute tour pops up",
+   "shot": "screenshots/welcome-tour-start.png",
+   "crop": [
+    40,
+    150,
+    860,
+    820
+   ],
+   "caption": "7 quick steps. Next, Back, or tap X.",
+   "theme": "teal"
+  },
+  {
+   "kind": "shot",
+   "title": "2. It points at what actually matters",
+   "shot": "screenshots/welcome-tour-step.png",
+   "crop": [
+    690,
+    150,
+    1240,
+    560
+   ],
+   "caption": "Like your profile strength, and what unlocks alumni referrals.",
+   "theme": "teal"
+  },
+  {
+   "kind": "tip",
+   "num": 3,
+   "title": "A tour made for your role",
+   "body": "Students, alumni and faculty each get their own tour. You see your stuff, not the admin panel."
+  },
+  {
+   "kind": "tip",
+   "num": 4,
+   "title": "Done before your chai cools",
+   "body": "About a minute, and you know where sessions, referrals and your updates live. No 'bro, where is that button?' in the batch group."
+  },
+  {
+   "kind": "cta",
+   "title": "Tag your college. And the friend who never reads instructions",
+   "body": "30-day free trial for colleges, no card needed.",
+   "button": "mycampusforum.com"
+  }
+ ]
+}
