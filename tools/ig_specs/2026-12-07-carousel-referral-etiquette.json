@@ -1,0 +1,11 @@
+{
+ "slides": [
+  {"kind": "cover", "kicker": "Monday referral etiquette", "title": "Your senior replied. Now don't fumble it", "theme": "orange", "emoji": "🤝"},
+  {"kind": "tip", "num": 1, "title": "Accept fast, say hi the same day", "body": "A senior invited you for a role? Don't leave it on seen for a week. Short, polite, curious wins."},
+  {"kind": "shot", "title": "The chat opens right on the role", "shot": "screenshots/student-alumni-chat.png", "crop": [0, 0, 1400, 940], "caption": "Role and company up top, so nobody asks 'which job was this?'"},
+  {"kind": "tip", "num": 2, "title": "Have a 30-second project answer ready", "body": "Seniors will ask what you built. Say what it does, the stack, and one tricky bit you solved."},
+  {"kind": "tip", "num": 3, "title": "Check the status before you ping 'any update?'", "body": "Every referral shows where it is: requested, matched, accepted, chat, interview, offer."},
+  {"kind": "shot", "title": "Every step, with dates", "shot": "screenshots/referral-status-timeline.png", "crop": [650, 180, 1390, 812], "caption": "First match to final outcome."},
+  {"kind": "cta", "title": "Send this to your placement squad", "body": "Tag your college. 30-day free trial for colleges, no card needed.", "button": "mycampusforum.com"}
+ ]
+}
