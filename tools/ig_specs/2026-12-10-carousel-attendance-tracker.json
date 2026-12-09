@@ -1,0 +1,48 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Swipe: attendance, sorted",
+   "title": "Stop doing attendance maths at 1 AM",
+   "theme": "teal",
+   "emoji": "📊"
+  },
+  {
+   "kind": "shot",
+   "title": "1. Your % per subject, always up to date",
+   "shot": "screenshots/student-attendance.png",
+   "crop": [
+    50,
+    190,
+    1365,
+    1189
+   ],
+   "caption": "Classes attended vs the 75% cut-off, class by class.",
+   "theme": "purple"
+  },
+  {
+   "kind": "tip",
+   "num": 2,
+   "title": "Scan the class QR, you're in",
+   "body": "Check in from your phone in class. A campus location check comes with it, so the hostel-bed proxy is retired."
+  },
+  {
+   "kind": "tip",
+   "num": 3,
+   "title": "Online class? It counts too",
+   "body": "Attendance can come from the time you actually spend in an online class. No shouting 'present' while on mute."
+  },
+  {
+   "kind": "tip",
+   "num": 4,
+   "title": "Need a day off? Apply in the app",
+   "body": "Send a leave request from your phone. Each teacher approves it, and you see when they do."
+  },
+  {
+   "kind": "cta",
+   "title": "Tag your college. And your bunk-counting friend",
+   "body": "30-day free trial for colleges, no card needed.",
+   "button": "mycampusforum.com"
+  }
+ ]
+}
