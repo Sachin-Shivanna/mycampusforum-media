@@ -1,0 +1,11 @@
+{
+ "slides": [
+  {"kind": "cover", "kicker": "Monday: submission week", "title": "The end-sem submission week survival kit", "theme": "orange", "emoji": "⏳"},
+  {"kind": "tip", "num": 1, "title": "Make one deadline list on day one", "body": "Five subjects, five due dates. Write them all down on Monday and Friday stops being a surprise."},
+  {"kind": "shot", "title": "2. Your list is already made", "shot": "screenshots/student-assignments.png", "crop": [62, 182, 760, 690], "caption": "Open a course, tap Assignments: every due date and its points in one list.", "theme": "purple"},
+  {"kind": "tip", "num": 3, "title": "Submit a day early. Check it says Submitted", "body": "Upload, then look for the status. 'Sir, did you get my mail?' is not a backup plan."},
+  {"kind": "tip", "num": 4, "title": "Read last time's feedback first", "body": "The comments on your last submission are the cheat sheet for the next one. Fix that one thing."},
+  {"kind": "tip", "num": 5, "title": "Need more time? Ask before, not after", "body": "Extensions are your teacher's call. Asking at 11:58 PM is not a strategy."},
+  {"kind": "cta", "title": "Save this for submission week. Tag your college", "body": "30-day free trial for colleges, no card needed.", "button": "mycampusforum.com"}
+ ]
+}
