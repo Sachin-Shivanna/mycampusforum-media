@@ -1,0 +1,10 @@
+{
+ "slides": [
+  {"kind": "cover", "kicker": "Swipe: notifications, sorted", "title": "847 unread in the batch group. One was for you", "theme": "purple", "emoji": "🔔"},
+  {"kind": "tip", "num": 1, "title": "The batch group is not a notice board", "body": "Your session approval, a senior's reply, a referral match. All buried under 300 good-morning stickers."},
+  {"kind": "shot", "title": "2. One bell, only your stuff", "shot": "screenshots/student-notifications-bell.png", "crop": [0, 108, 545, 470], "caption": "A senior's reply, a referral match, a session reminder, a circle invite. One list."},
+  {"kind": "tip", "num": 3, "title": "Live in about a second. No refresh", "body": "Approvals, announcements, registrations, cancellations. They land while you're still on the page."},
+  {"kind": "shot", "title": "4. You choose what pings you", "shot": "screenshots/notification-preferences.png", "crop": [300, 90, 1360, 770], "caption": "Event by event: in the app, by email, both or neither."},
+  {"kind": "cta", "title": "Tag your college. And the friend who mutes everything", "body": "30-day free trial for colleges, no card needed.", "button": "mycampusforum.com"}
+ ]
+}
