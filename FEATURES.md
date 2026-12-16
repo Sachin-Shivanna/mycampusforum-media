@@ -30,7 +30,7 @@ All daily posting tasks (LinkedIn, Instagram, X/Twitter) pick features from this
 | F17 | Verified alumni (corporate email + admin approval) | Institutions, students | Alumni verified via corporate email and an admin approval queue, so students know who they're talking to | live | admin-alumni-verification-queue.png | | 2026-11-06 | 2026-12-02 |
 | F18 | Bulk invitations (CSV import) | Institutions | Invite thousands of students/alumni from a CSV with templates, de-duplication and history | live | admin-csv-bulk-invite.png | | | 2026-11-14 |
 | F19 | Announcements (email + in-app) | Institutions | Broadcast to students, alumni or specific channels with sent/read tracking | live | admin-announcements-read-tracking.png | | | 2026-11-15 |
-| F20 | Admin dashboard & placement funnel | Institutions | One view of students, alumni, connections, sessions, flags and the match → interview → offer funnel | live | admin-dashboard.png | |  2026-12-17 |
+| F20 | Admin dashboard & placement funnel | Institutions | One view of students, alumni, connections, sessions, flags and the match → interview → offer funnel | live | admin-dashboard.png | | | 2026-12-17 |
 | F21 | Student facilitation status | Institutions | See who never logged in, who's missing a resume, who's active — and nudge them | live | admin-student-facilitation.png / admin-student-reminder.png | | | 2026-12-01 |
 | F22 | Content moderation (flags) | Institutions | Flagged content goes to admins before it affects users; escalation workflow | live | admin-moderation-flags.png | | | 2026-12-09 |
 | F23 | Support inbox / Contact Admin | Everyone | Students and alumni message the admin team directly; admins work a shared inbox | live | admin-support-inbox.png | | 2026-12-12 | 2026-12-10 |
