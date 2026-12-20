@@ -1,0 +1,11 @@
+{
+ "slides": [
+  {"kind": "cover", "kicker": "Monday: end-sem mode", "title": "Your end-sem revision plan. Built from the right notes.", "theme": "teal", "emoji": "🗓️"},
+  {"kind": "tip", "num": 1, "title": "Start with your prof's notes", "body": "Not a senior's 2019 PDF. Exams follow what was taught this sem, so revise from that first."},
+  {"kind": "tip", "num": 2, "title": "One page per unit", "body": "Squeeze each unit onto a single sheet: key terms, formulas, one solved example. That sheet is your night-before revision."},
+  {"kind": "tip", "num": 3, "title": "Past papers before new chapters", "body": "Solve one old paper early in the week. It shows you which units need the most time."},
+  {"kind": "tip", "num": 4, "title": "Park doubts, then ask early", "body": "Keep a running doubts list. Take it to your prof or a senior days before the exam, not in the exam hall corridor."},
+  {"kind": "shot", "title": "All your course notes, one tab", "shot": "screenshots/student-learn-course-materials.png", "crop": [40, 30, 920, 570], "caption": "Learn: your faculty's notes, problem sets and past papers by year and semester.", "theme": "purple"},
+  {"kind": "cta", "title": "Save this for end-sem week", "body": "Tag your college. 30-day free trial for colleges, no card needed.", "button": "mycampusforum.com"}
+ ]
+}
