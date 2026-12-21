@@ -1,0 +1,8 @@
+{"kind":"slides","audio_from":"assets/video/story-of-growth-720p.mp4","audio_start":78,
+"scenes":[
+{"type":"text","pill":"POV: 11:58 PM, hostel","lines":["\"Dear students,","class at 8 AM","tomorrow.\""],"accent_last":true,"theme":"purple","dur":3},
+{"type":"text","lines":["Half the batch:","asleep.","Other half: panic."],"accent_last":true,"theme":"teal","dur":3},
+{"type":"shot","top":"What if notices were planned ahead?","shot":"screenshots/admin-scheduled-announcements.png","crop":[28,232,480,596],"bottom":"Your college writes it now.","theme":"purple","dur":3.8},
+{"type":"shot","top":"And picks when it goes out.","shot":"screenshots/admin-scheduled-announcements.png","crop":[495,378,830,596],"bottom":"8:30 in the morning. Not midnight.","theme":"teal","dur":3.8},
+{"type":"text","pill":"When it's time","lines":["In the app.","In your email.","You, well rested."],"accent_last":true,"theme":"purple","dur":3},
+{"type":"end","lines":["Good notices have","good timing."],"sub":"Scheduled announcements on MyCampusForum.","button":"mycampusforum.com","dur":3.4}]}
