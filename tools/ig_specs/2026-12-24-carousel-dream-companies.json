@@ -1,0 +1,55 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Swipe: your 2027 resolution",
+   "title": "Your dream-company list deserves better than your Notes app",
+   "theme": "teal",
+   "emoji": "🎯"
+  },
+  {
+   "kind": "tip",
+   "num": 1,
+   "title": "Pick 10, not 100",
+   "body": "Applying to every company on earth is not a plan. Choose the ones you actually want a referral into."
+  },
+  {
+   "kind": "shot",
+   "title": "2. Put them on your profile",
+   "shot": "screenshots/student-target-companies.png",
+   "crop": [
+    134,
+    350,
+    866,
+    720
+   ],
+   "caption": "Up to 10 target companies, right on your profile. Search where alumni work, or type any name.",
+   "theme": "purple"
+  },
+  {
+   "kind": "tip",
+   "num": 3,
+   "title": "Start where your seniors already work",
+   "body": "Suggestions show companies where alumni from your college work, and how many are open to referrals."
+  },
+  {
+   "kind": "shot",
+   "title": "4. Get profile-ready",
+   "shot": "screenshots/student-target-companies.png",
+   "crop": [
+    896,
+    38,
+    1266,
+    360
+   ],
+   "caption": "The profile coach shows your quickest fixes.",
+   "theme": "purple"
+  },
+  {
+   "kind": "cta",
+   "title": "Tag the friend with 47 dream companies in Notes",
+   "body": "And tag your college. 30-day free trial for colleges, no card needed.",
+   "button": "mycampusforum.com"
+  }
+ ]
+}
