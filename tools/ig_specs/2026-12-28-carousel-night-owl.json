@@ -1,0 +1,49 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Monday, night-owl mode",
+   "title": "Your late-night revision kit (it's not just more chai)",
+   "theme": "ink",
+   "emoji": "🦉"
+  },
+  {
+   "kind": "tip",
+   "num": 1,
+   "title": "Pick tonight's 2 units before 10 PM",
+   "body": "Decide while you're still awake enough to choose well. At 1 AM, everything looks equally scary."
+  },
+  {
+   "kind": "tip",
+   "num": 2,
+   "title": "Study in 45-minute blocks",
+   "body": "Then stand up, refill your water bottle and look at something far away for a minute."
+  },
+  {
+   "kind": "shot",
+   "title": "Turn the lights down on your screen",
+   "shot": "screenshots/dark-mode-student-home.png",
+   "crop": [
+    262,
+    125,
+    940,
+    560
+   ],
+   "caption": "Dark, Light or System, plus 10 accent colours (demo data).",
+   "theme": "ink"
+  },
+  {
+   "kind": "tip",
+   "num": 3,
+   "title": "Set a stop time and keep it",
+   "body": "A few hours of sleep before the paper beats an all-nighter you can't remember writing."
+  },
+  {
+   "kind": "cta",
+   "title": "Save this for tonight's revision",
+   "body": "Send it to the friend who studies on full brightness at 3 AM. And tag your college.",
+   "button": "mycampusforum.com",
+   "theme": "ink"
+  }
+ ]
+}
