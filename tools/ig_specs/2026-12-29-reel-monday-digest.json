@@ -1,0 +1,75 @@
+{
+"kind": "slides",
+"audio_from": "assets/video/story-of-growth-720p.mp4",
+"audio_start": 120,
+"scenes": [
+{
+"type": "text",
+"pill": "POV: back from home",
+"lines": [
+"Weekend offline.",
+"Monday, 8 AM.",
+"What did I miss?"
+],
+"accent_last": true,
+"theme": "purple",
+"dur": 3
+},
+{
+"type": "text",
+"lines": [
+"Scroll 6 groups?",
+"Ask the CR?",
+"Or..."
+],
+"accent_last": true,
+"theme": "teal",
+"dur": 3
+},
+{
+"type": "text",
+"pill": "One short Monday email",
+"lines": [
+"Sessions coming",
+"up in your dept."
+],
+"accent_last": true,
+"theme": "purple",
+"dur": 3
+},
+{
+"type": "text",
+"pill": "Also in it",
+"lines": [
+"Unread chats.",
+"Stuff waiting",
+"on you."
+],
+"accent_last": true,
+"theme": "teal",
+"dur": 3
+},
+{
+"type": "text",
+"pill": "Your inbox, your rules",
+"lines": [
+"Pick sections.",
+"Or unsubscribe.",
+"No hard feelings."
+],
+"accent_last": true,
+"theme": "purple",
+"dur": 3
+},
+{
+"type": "end",
+"lines": [
+"Catch up in",
+"one email."
+],
+"sub": "The weekly digest on MyCampusForum.",
+"button": "mycampusforum.com",
+"dur": 3.4
+}
+]
+}
