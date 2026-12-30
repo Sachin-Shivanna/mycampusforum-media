@@ -1,0 +1,55 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Swipe: before you DM that senior",
+   "title": "\"Hi, I'm a senior at your dream company.\" Are they though?",
+   "theme": "ink",
+   "emoji": "🕵️"
+  },
+  {
+   "kind": "tip",
+   "num": 1,
+   "title": "Random profiles are not seniors",
+   "body": "Anyone can type a big company into a bio. Before you share your resume, you deserve to know who's on the other side."
+  },
+  {
+   "kind": "shot",
+   "title": "2. Work email verified first",
+   "shot": "screenshots/admin-alumni-verification-queue.png",
+   "crop": [
+    30,
+    270,
+    620,
+    670
+   ],
+   "caption": "Every alum who applies shows batch, company and role, with a tick once their email is verified.",
+   "theme": "purple"
+  },
+  {
+   "kind": "shot",
+   "title": "3. Then your college approves",
+   "shot": "screenshots/admin-alumni-verification-queue.png",
+   "crop": [
+    1000,
+    330,
+    1375,
+    560
+   ],
+   "caption": "Your college approves or rejects each alum before they get in.",
+   "theme": "purple"
+  },
+  {
+   "kind": "tip",
+   "num": 4,
+   "title": "Then ask your questions freely",
+   "body": "Interview prep, which elective, is the role worth it. Ask a senior your college actually approved."
+  },
+  {
+   "kind": "cta",
+   "title": "Tag the friend who trusts every bio",
+   "body": "And tag your college. 30-day free trial for colleges, no card needed.",
+   "button": "mycampusforum.com"
+  }
+ ]
+}
